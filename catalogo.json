@@ -1,10 +1,10 @@
 {
     "publicado":  "2026-11-03",
     "lanzador":  {
-                     "version":  "1.0.2",
-                     "paquete":  "paquetes/DPG.Lanzador-1.0.2.zip",
-                     "sha256":  "901B932ADC5FBF03048CE1B7D9439DF507D4012B2248182F553C65FEF0621CE0",
-                     "novedades":  "Actualizar todas se lee cuando no hay nada pendiente. La autoactualización ya no deja el archivo .old.",
+                     "version":  "1.1.0",
+                     "paquete":  "paquetes/DPG.Lanzador-1.1.0.zip",
+                     "sha256":  "6216329E50B91E637045E563E8BA5B191515D4576D2A777C1288AFC7213EED7A",
+                     "novedades":  "Complementos: el motor 3D de DPG Tools se descarga aparte y solo cuando cambia.",
                      "fecha":  "2026-11-03"
                  },
     "apps":  [
@@ -20,6 +20,32 @@
                      "sha256":  "28F4D3233BB368D681123797FD54B14EA2F028D761AA5474E4AFB97C02B6EBA0",
                      "novedades":  "Licencia DPG por equipo. Caras gemelas en FreeForm al reflejar aquí mismo. Acabado de suelo y remecanizado 5 ejes sin cruzar vínculos.",
                      "fecha":  "2026-11-03"
+                 },
+                 {
+                     "id":  "tools",
+                     "nombre":  "DPG Tools",
+                     "descripcion":  "Condiciones de corte por herramienta, portas, platos y altas en la KBM.",
+                     "carpeta":  "DPG.Tools",
+                     "archivo":  "DPG.Tools.Esprit.dll",
+                     "color":  "#2DB67C",
+                     "version":  "1.1.0",
+                     "paquete":  "paquetes/DPG.Tools-1.1.0.zip",
+                     "sha256":  "E0B5E50B7103FC2B991B62E57A5DFEB3652EAF6A31C35B3D8AA3DF64EBC6F95E",
+                     "novedades":  "Primera versión en el lanzador. Pide licencia DPG por equipo.",
+                     "fecha":  "2026-11-03",
+                     "complementos":  [
+                                          {
+                                              "id":  "motor",
+                                              "nombre":  "Motor 3D",
+                                              "marca":  "motor\\version.json",
+                                              "clave":  "motor",
+                                              "version":  "0.2.0",
+                                              "paquete":  "paquetes/DPG.Tools-motor-0.2.0.zip",
+                                              "sha256":  "B779197B7BD1E4C9988EECED04C08A5EC8DDE8756A4DDBA33EE1C9BBD6955699",
+                                              "novedades":  "",
+                                              "fecha":  "2026-11-03"
+                                          }
+                                      ]
                  }
              ]
 }
