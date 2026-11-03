@@ -1,0 +1,25 @@
+{
+    "publicado":  "2026-11-03",
+    "lanzador":  {
+                     "version":  "1.0.0",
+                     "paquete":  "paquetes/DPG.Lanzador-1.0.0.zip",
+                     "sha256":  "A443DE88B2B85685F9F60128D552A098B1B04D6686207294038D93506955D17A",
+                     "novedades":  "Primera versión del lanzador DPG.",
+                     "fecha":  "2026-11-03"
+                 },
+    "apps":  [
+                 {
+                     "id":  "espejo",
+                     "nombre":  "DPG Espejo",
+                     "descripcion":  "Refleja la pieza completa o las operaciones marcadas, con su concordancia.",
+                     "carpeta":  "DPG.Espejo",
+                     "archivo":  "DPG.Espejo.dll",
+                     "color":  "#3F8CFF",
+                     "version":  "1.3.0",
+                     "paquete":  "paquetes/DPG.Espejo-1.3.0.zip",
+                     "sha256":  "28F4D3233BB368D681123797FD54B14EA2F028D761AA5474E4AFB97C02B6EBA0",
+                     "novedades":  "Licencia DPG por equipo. Caras gemelas en FreeForm al reflejar aquí mismo. Acabado de suelo y remecanizado 5 ejes sin cruzar vínculos.",
+                     "fecha":  "2026-11-03"
+                 }
+             ]
+}

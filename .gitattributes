@@ -1,0 +1,3 @@
+*.zip binary
+*.sig -text
+catalogo.json -text
