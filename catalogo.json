@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-03",
+    "publicado":  "2026-11-04",
     "lanzador":  {
                      "version":  "1.1.0",
                      "paquete":  "paquetes/DPG.Lanzador-1.1.0.zip",
@@ -28,11 +28,11 @@
                      "carpeta":  "DPG.Tools",
                      "archivo":  "DPG.Tools.Esprit.dll",
                      "color":  "#2DB67C",
-                     "version":  "1.1.0",
-                     "paquete":  "paquetes/DPG.Tools-1.1.0.zip",
-                     "sha256":  "E0B5E50B7103FC2B991B62E57A5DFEB3652EAF6A31C35B3D8AA3DF64EBC6F95E",
-                     "novedades":  "Primera versión en el lanzador. Pide licencia DPG por equipo.",
-                     "fecha":  "2026-11-03",
+                     "version":  "1.1.1",
+                     "paquete":  "paquetes/DPG.Tools-1.1.1.zip",
+                     "sha256":  "FB8D9B566D6D8F008395E448B68AC3798E0521B7025467D397051C55811644E6",
+                     "novedades":  "La cabecera enseña la versión de la app (la misma que el lanzador) y, al lado, la del motor 3D.",
+                     "fecha":  "2026-11-04",
                      "complementos":  [
                                           {
                                               "id":  "motor",
@@ -43,7 +43,7 @@
                                               "paquete":  "paquetes/DPG.Tools-motor-0.2.0.zip",
                                               "sha256":  "B779197B7BD1E4C9988EECED04C08A5EC8DDE8756A4DDBA33EE1C9BBD6955699",
                                               "novedades":  "",
-                                              "fecha":  "2026-11-03"
+                                              "fecha":  "2026-11-04"
                                           }
                                       ]
                  }
