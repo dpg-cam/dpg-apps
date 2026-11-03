@@ -1,10 +1,10 @@
 {
     "publicado":  "2026-11-03",
     "lanzador":  {
-                     "version":  "1.0.0",
-                     "paquete":  "paquetes/DPG.Lanzador-1.0.0.zip",
-                     "sha256":  "A443DE88B2B85685F9F60128D552A098B1B04D6686207294038D93506955D17A",
-                     "novedades":  "Primera versión del lanzador DPG.",
+                     "version":  "1.0.1",
+                     "paquete":  "paquetes/DPG.Lanzador-1.0.1.zip",
+                     "sha256":  "878A6AB330EB68C1DBF39E04CA1DC708CC80C41BB4E0EDFB32A6CAFB47E26AED",
+                     "novedades":  "El botón Actualizar todas se apaga cuando no hay nada que actualizar.",
                      "fecha":  "2026-11-03"
                  },
     "apps":  [
