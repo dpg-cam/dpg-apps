@@ -1,11 +1,11 @@
 {
     "publicado":  "2026-11-04",
     "lanzador":  {
-                     "version":  "1.1.0",
-                     "paquete":  "paquetes/DPG.Lanzador-1.1.0.zip",
-                     "sha256":  "6216329E50B91E637045E563E8BA5B191515D4576D2A777C1288AFC7213EED7A",
-                     "novedades":  "Complementos: el motor 3D de DPG Tools se descarga aparte y solo cuando cambia.",
-                     "fecha":  "2026-11-03"
+                     "version":  "1.2.0",
+                     "paquete":  "paquetes/DPG.Lanzador-1.2.0.zip",
+                     "sha256":  "75C87C745EEB49BFB39D9C84E8F584DE477AAF4E379216A311F83C2869BA0BEE",
+                     "novedades":  "Nueva dirección de descargas: apps.dpg-cam.com, con reserva si una falla.",
+                     "fecha":  "2026-11-04"
                  },
     "apps":  [
                  {
@@ -47,5 +47,9 @@
                                           }
                                       ]
                  }
-             ]
+             ],
+    "origenes":  [
+                     "https://apps.dpg-cam.com/",
+                     "https://raw.githubusercontent.com/dpg-cam/dpg-apps/main/"
+                 ]
 }
