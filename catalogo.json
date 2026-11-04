@@ -9,19 +9,6 @@
                  },
     "apps":  [
                  {
-                     "id":  "espejo",
-                     "nombre":  "DPG Espejo",
-                     "descripcion":  "Refleja la pieza completa o las operaciones marcadas, con su concordancia.",
-                     "carpeta":  "DPG.Espejo",
-                     "archivo":  "DPG.Espejo.dll",
-                     "color":  "#3F8CFF",
-                     "version":  "1.3.0",
-                     "paquete":  "paquetes/DPG.Espejo-1.3.0.zip",
-                     "sha256":  "28F4D3233BB368D681123797FD54B14EA2F028D761AA5474E4AFB97C02B6EBA0",
-                     "novedades":  "Licencia DPG por equipo. Caras gemelas en FreeForm al reflejar aquí mismo. Acabado de suelo y remecanizado 5 ejes sin cruzar vínculos.",
-                     "fecha":  "2026-11-03"
-                 },
-                 {
                      "id":  "tools",
                      "nombre":  "DPG Tools",
                      "descripcion":  "Condiciones de corte por herramienta, portas, platos y altas en la KBM.",
@@ -46,6 +33,19 @@
                                               "fecha":  "2026-11-04"
                                           }
                                       ]
+                 },
+                 {
+                     "id":  "espejo",
+                     "nombre":  "DPG Espejo",
+                     "descripcion":  "Refleja la pieza completa o las operaciones marcadas, con su concordancia.",
+                     "carpeta":  "DPG.Espejo",
+                     "archivo":  "DPG.Espejo.dll",
+                     "color":  "#3F8CFF",
+                     "version":  "1.4.0",
+                     "paquete":  "paquetes/DPG.Espejo-1.4.0.zip",
+                     "sha256":  "74CE1318C85FF60D47C11420A154DDD1730552BB2D446BF478AC19253545DBBE",
+                     "novedades":  "Ventana propia, igual que antes, sin componentes de terceros. Ahora sale el aviso de por qué no se puede crear la simetría, y la explicación de cada operación se lee entera.",
+                     "fecha":  "2026-11-04"
                  }
              ],
     "origenes":  [
