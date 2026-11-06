@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-04",
+    "publicado":  "2026-11-06",
     "lanzador":  {
                      "version":  "1.2.1",
                      "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
@@ -8,32 +8,6 @@
                      "fecha":  "2026-11-04"
                  },
     "apps":  [
-                 {
-                     "id":  "tools",
-                     "nombre":  "DPG Tools",
-                     "descripcion":  "Condiciones de corte por herramienta, portas, platos y altas en la KBM.",
-                     "carpeta":  "DPG.Tools",
-                     "archivo":  "DPG.Tools.Esprit.dll",
-                     "color":  "#2DB67C",
-                     "version":  "1.1.1",
-                     "paquete":  "paquetes/DPG.Tools-1.1.1.zip",
-                     "sha256":  "FB8D9B566D6D8F008395E448B68AC3798E0521B7025467D397051C55811644E6",
-                     "novedades":  "La cabecera enseña la versión de la app (la misma que el lanzador) y, al lado, la del motor 3D.",
-                     "fecha":  "2026-11-04",
-                     "complementos":  [
-                                          {
-                                              "id":  "motor",
-                                              "nombre":  "Motor 3D",
-                                              "marca":  "motor\\version.json",
-                                              "clave":  "motor",
-                                              "version":  "0.2.0",
-                                              "paquete":  "paquetes/DPG.Tools-motor-0.2.0.zip",
-                                              "sha256":  "B779197B7BD1E4C9988EECED04C08A5EC8DDE8756A4DDBA33EE1C9BBD6955699",
-                                              "novedades":  "",
-                                              "fecha":  "2026-11-04"
-                                          }
-                                      ]
-                 },
                  {
                      "id":  "espejo",
                      "nombre":  "DPG Espejo",
@@ -46,6 +20,32 @@
                      "sha256":  "74CE1318C85FF60D47C11420A154DDD1730552BB2D446BF478AC19253545DBBE",
                      "novedades":  "Ventana propia, igual que antes, sin componentes de terceros. Ahora sale el aviso de por qué no se puede crear la simetría, y la explicación de cada operación se lee entera.",
                      "fecha":  "2026-11-04"
+                 },
+                 {
+                     "id":  "tools",
+                     "nombre":  "DPG Tools",
+                     "descripcion":  "Condiciones de corte por herramienta, portas, platos y altas en la KBM.",
+                     "carpeta":  "DPG.Tools",
+                     "archivo":  "DPG.Tools.Esprit.dll",
+                     "color":  "#2DB67C",
+                     "version":  "1.2.0",
+                     "paquete":  "paquetes/DPG.Tools-1.2.0.zip",
+                     "sha256":  "2DCC41220E0752788734DE1F2F55666BB48E3B7280FA073DC4D9949A4AE93C8C",
+                     "novedades":  "M.A. Ford entero: los 6723 códigos del catálogo general europeo, con SUMEC como segunda fuente. Kendu entero. Familias nuevas: esférica cónica, fresa de radio invertido y broca de centrar. Chaflanes con su forma de ESPRIT (en punta, truncado, delante y detrás) y su dibujo en el visor. «Ver página» abre el PDF del catálogo en la página del artículo.",
+                     "fecha":  "2026-11-06",
+                     "complementos":  [
+                                          {
+                                              "id":  "motor",
+                                              "nombre":  "Motor 3D",
+                                              "marca":  "motor\\version.json",
+                                              "clave":  "motor",
+                                              "version":  "0.3.0",
+                                              "paquete":  "paquetes/DPG.Tools-motor-0.3.0.zip",
+                                              "sha256":  "EB481BB4806A5706724529705D85FAFFB2D310E2507C135F6F264E1E06438E8C",
+                                              "novedades":  "",
+                                              "fecha":  "2026-11-06"
+                                          }
+                                      ]
                  }
              ],
     "origenes":  [
