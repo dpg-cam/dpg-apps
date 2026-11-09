@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-06",
+    "publicado":  "2026-11-09",
     "lanzador":  {
                      "version":  "1.2.1",
                      "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
@@ -28,22 +28,22 @@
                      "carpeta":  "DPG.Tools",
                      "archivo":  "DPG.Tools.Esprit.dll",
                      "color":  "#2DB67C",
-                     "version":  "1.2.0",
-                     "paquete":  "paquetes/DPG.Tools-1.2.0.zip",
-                     "sha256":  "2DCC41220E0752788734DE1F2F55666BB48E3B7280FA073DC4D9949A4AE93C8C",
-                     "novedades":  "M.A. Ford entero: los 6723 códigos del catálogo general europeo, con SUMEC como segunda fuente. Kendu entero. Familias nuevas: esférica cónica, fresa de radio invertido y broca de centrar. Chaflanes con su forma de ESPRIT (en punta, truncado, delante y detrás) y su dibujo en el visor. «Ver página» abre el PDF del catálogo en la página del artículo.",
-                     "fecha":  "2026-11-06",
+                     "version":  "1.3.0",
+                     "paquete":  "paquetes/DPG.Tools-1.3.0.zip",
+                     "sha256":  "7F837DF3A1E58FC247DC6E4ADD70A42CC4597994966B2852421964A8F9957CB0",
+                     "novedades":  "Platos Mitsubishi AXD4000 con sus plaquitas reales (cuerpo detallado de Mitsubishi y la plaquita XDGX que elijas). Ceratizit y Hoffmann: machos, fresas de roscar, escariadores, avellanadores y brocas de centrar. Kennametal y EMUGE: brocas, machos y fresas de roscar enterizas. Herramientas muy cortas con FP 15. Platos 10 veces más ligeros y más rápidos de crear. «Crear plato» con su propio aspecto.",
+                     "fecha":  "2026-11-09",
                      "complementos":  [
                                           {
                                               "id":  "motor",
                                               "nombre":  "Motor 3D",
                                               "marca":  "motor\\version.json",
                                               "clave":  "motor",
-                                              "version":  "0.3.0",
-                                              "paquete":  "paquetes/DPG.Tools-motor-0.3.0.zip",
-                                              "sha256":  "EB481BB4806A5706724529705D85FAFFB2D310E2507C135F6F264E1E06438E8C",
+                                              "version":  "0.4.0",
+                                              "paquete":  "paquetes/DPG.Tools-motor-0.4.0.zip",
+                                              "sha256":  "F8492E0E2BB7A5382C90795199A3CD5141A252693C442B7820010C116D42A8EE",
                                               "novedades":  "",
-                                              "fecha":  "2026-11-06"
+                                              "fecha":  "2026-11-09"
                                           }
                                       ]
                  }
