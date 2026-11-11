@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-09",
+    "publicado":  "2026-11-11",
     "lanzador":  {
                      "version":  "1.2.1",
                      "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
@@ -46,6 +46,19 @@
                                               "fecha":  "2026-11-09"
                                           }
                                       ]
+                 },
+                 {
+                     "id":  "ceroeje",
+                     "nombre":  "DPG Cero a Eje",
+                     "descripcion":  "Convierte el cero de la pieza en un eje de trabajo con nombre, o mueve el cero al origen de un eje.",
+                     "carpeta":  "DPG.CeroAEje",
+                     "archivo":  "DPG.CeroAEje.dll",
+                     "color":  "#FF7A29",
+                     "version":  "1.4.2",
+                     "paquete":  "paquetes/DPG.CeroAEje-1.4.2.zip",
+                     "sha256":  "A816A43013DA6B4F4FDA503A0387FC38CD7CC17731B205C862239E1E4F791D47",
+                     "novedades":  "Convierte el cero de la pieza en un eje con el nombre que quieras, o mueve el cero al origen de un eje, viéndolo antes en 3D respecto a la máquina. Deshacer incluido.",
+                     "fecha":  "2026-11-11"
                  }
              ],
     "origenes":  [
