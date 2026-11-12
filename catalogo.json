@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-11",
+    "publicado":  "2026-11-13",
     "lanzador":  {
                      "version":  "1.2.1",
                      "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
@@ -59,6 +59,19 @@
                      "sha256":  "A816A43013DA6B4F4FDA503A0387FC38CD7CC17731B205C862239E1E4F791D47",
                      "novedades":  "Convierte el cero de la pieza en un eje con el nombre que quieras, o mueve el cero al origen de un eje, viéndolo antes en 3D respecto a la máquina. Deshacer incluido.",
                      "fecha":  "2026-11-11"
+                 },
+                 {
+                     "id":  "importar",
+                     "nombre":  "DPG Importar CATIA",
+                     "descripcion":  "Importa a ESPRIT cuerpos y superficies de CATIA o de Designer, cada uno a su capa, y asigna pieza y stock.",
+                     "carpeta":  "DPG.ImportarCatia",
+                     "archivo":  "DPG.ImportarCatia.dll",
+                     "color":  "#0072BC",
+                     "version":  "1.0.0",
+                     "paquete":  "paquetes/DPG.ImportarCatia-1.0.0.zip",
+                     "sha256":  "97E3643567DE2C99448D859B345DDEB1FD56DB941CB04AEEC808DBB6A29C0C6A",
+                     "novedades":  "Importa a ESPRIT cuerpos y superficies de CATIA o de Designer, cada uno a su capa. Lee las capas originales del VDF. Pestaña Pieza y stock para asignar sólidos. La ventana no bloquea ESPRIT.",
+                     "fecha":  "2026-11-13"
                  }
              ],
     "origenes":  [
