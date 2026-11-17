@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-13",
+    "publicado":  "2026-11-17",
     "lanzador":  {
                      "version":  "1.2.1",
                      "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
@@ -67,11 +67,11 @@
                      "carpeta":  "DPG.ImportarCatia",
                      "archivo":  "DPG.ImportarCatia.dll",
                      "color":  "#0072BC",
-                     "version":  "1.0.0",
-                     "paquete":  "paquetes/DPG.ImportarCatia-1.0.0.zip",
-                     "sha256":  "97E3643567DE2C99448D859B345DDEB1FD56DB941CB04AEEC808DBB6A29C0C6A",
-                     "novedades":  "Importa a ESPRIT cuerpos y superficies de CATIA o de Designer, cada uno a su capa. Lee las capas originales del VDF. Pestaña Pieza y stock para asignar sólidos. La ventana no bloquea ESPRIT.",
-                     "fecha":  "2026-11-13"
+                     "version":  "1.4.2",
+                     "paquete":  "paquetes/DPG.ImportarCatia-1.4.2.zip",
+                     "sha256":  "59BA15A9D1F3F0C677183EBC479CB30D7C394082D815AD2F350CC98E7A4ADC57",
+                     "novedades":  "Ahora importa los ejes de CATIA y de Designer como planos de trabajo. La lista sale agrupada por capa o por Geometrical Set, con cada superficie suelta, y puedes traer solo lo que no esta oculto en CATIA.",
+                     "fecha":  "2026-11-17"
                  }
              ],
     "origenes":  [
