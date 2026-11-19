@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-17",
+    "publicado":  "2026-11-19",
     "lanzador":  {
                      "version":  "1.2.1",
                      "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
@@ -62,16 +62,16 @@
                  },
                  {
                      "id":  "importar",
-                     "nombre":  "DPG Importar CATIA",
+                     "nombre":  "DPG Importar CAD",
                      "descripcion":  "Importa a ESPRIT cuerpos y superficies de CATIA o de Designer, cada uno a su capa, y asigna pieza y stock.",
                      "carpeta":  "DPG.ImportarCatia",
                      "archivo":  "DPG.ImportarCatia.dll",
                      "color":  "#0072BC",
-                     "version":  "1.4.2",
-                     "paquete":  "paquetes/DPG.ImportarCatia-1.4.2.zip",
-                     "sha256":  "59BA15A9D1F3F0C677183EBC479CB30D7C394082D815AD2F350CC98E7A4ADC57",
-                     "novedades":  "Ahora importa los ejes de CATIA y de Designer como planos de trabajo. La lista sale agrupada por capa o por Geometrical Set, con cada superficie suelta, y puedes traer solo lo que no esta oculto en CATIA.",
-                     "fecha":  "2026-11-17"
+                     "version":  "1.4.3",
+                     "paquete":  "paquetes/DPG.ImportarCatia-1.4.3.zip",
+                     "sha256":  "849ED3CDEAAC797ABE84F51ACA9B99D71D9FB618C4543BD0ABF2594A2F37A9D3",
+                     "novedades":  "La app pasa a llamarse DPG Importar CAD. Importa ejes de CATIA y Designer como planos de trabajo, agrupa por capa o Geometrical Set y puede traer solo lo visible.",
+                     "fecha":  "2026-11-19"
                  }
              ],
     "origenes":  [
