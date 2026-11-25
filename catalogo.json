@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-19",
+    "publicado":  "2026-11-25",
     "lanzador":  {
                      "version":  "1.2.1",
                      "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
@@ -72,6 +72,19 @@
                      "sha256":  "849ED3CDEAAC797ABE84F51ACA9B99D71D9FB618C4543BD0ABF2594A2F37A9D3",
                      "novedades":  "La app pasa a llamarse DPG Importar CAD. Importa ejes de CATIA y Designer como planos de trabajo, agrupa por capa o Geometrical Set y puede traer solo lo visible.",
                      "fecha":  "2026-11-19"
+                 },
+                 {
+                     "id":  "vistas",
+                     "nombre":  "DPG Vistas",
+                     "descripcion":  "Cubo de vistas en la esquina de la vista gráfica: caras, aristas y esquinas a un clic.",
+                     "carpeta":  "DPG.Vistas",
+                     "archivo":  "DPG.Vistas.dll",
+                     "color":  "#14B8A6",
+                     "version":  "1.0.0",
+                     "paquete":  "paquetes/DPG.Vistas-1.0.0.zip",
+                     "sha256":  "5520D5BCFDCAE41703B6BC0E9F48EF91D330580E9779D62AF3FB5C5E5A17E01B",
+                     "novedades":  "Primera versión. Un cubo de vistas arriba a la derecha de la vista gráfica: clic en una cara, arista o esquina y la pieza gira hasta allí con el mismo zoom. Casita para la vista inicial, triángulos y flechas para girar desde una cara, y menú con sombreado, alambre, tamaño y transparencia.",
+                     "fecha":  "2026-11-25"
                  }
              ],
     "origenes":  [
