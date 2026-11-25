@@ -85,6 +85,19 @@
                      "sha256":  "5520D5BCFDCAE41703B6BC0E9F48EF91D330580E9779D62AF3FB5C5E5A17E01B",
                      "novedades":  "Primera versión. Un cubo de vistas arriba a la derecha de la vista gráfica: clic en una cara, arista o esquina y la pieza gira hasta allí con el mismo zoom. Casita para la vista inicial, triángulos y flechas para girar desde una cara, y menú con sombreado, alambre, tamaño y transparencia.",
                      "fecha":  "2026-11-25"
+                 },
+                 {
+                     "id":  "operaciones",
+                     "nombre":  "DPG Operaciones",
+                     "descripcion":  "El panel Operaciones de ESPRIT en su propia ventana, para la segunda pantalla: operaciones, características, herramientas, propiedades y la trayectoria en 3D.",
+                     "carpeta":  "DPG.Operaciones",
+                     "archivo":  "DPG.Operaciones.dll",
+                     "color":  "#F59E0B",
+                     "version":  "1.0.0",
+                     "paquete":  "paquetes/DPG.Operaciones-1.0.0.zip",
+                     "sha256":  "7519DB1DA87DDC2C1D4AE2DC25EA83560C247FE710F8F6146B35ED09BCD51F17",
+                     "novedades":  "El panel Operaciones de ESPRIT en su propia ventana, para la segunda pantalla: operaciones, características, herramientas y propiedades, la trayectoria en 3D con la pieza de fondo, copiar y pegar operaciones, filtros por columna y los mensajes de error de ESPRIT.",
+                     "fecha":  "2026-11-25"
                  }
              ],
     "origenes":  [
