@@ -1,5 +1,5 @@
 {
-    "publicado":  "2026-11-25",
+    "publicado":  "2026-12-22",
     "lanzador":  {
                      "version":  "1.2.1",
                      "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
@@ -8,19 +8,6 @@
                      "fecha":  "2026-11-04"
                  },
     "apps":  [
-                 {
-                     "id":  "espejo",
-                     "nombre":  "DPG Espejo",
-                     "descripcion":  "Refleja la pieza completa o las operaciones marcadas, con su concordancia.",
-                     "carpeta":  "DPG.Espejo",
-                     "archivo":  "DPG.Espejo.dll",
-                     "color":  "#3F8CFF",
-                     "version":  "1.4.0",
-                     "paquete":  "paquetes/DPG.Espejo-1.4.0.zip",
-                     "sha256":  "74CE1318C85FF60D47C11420A154DDD1730552BB2D446BF478AC19253545DBBE",
-                     "novedades":  "Ventana propia, igual que antes, sin componentes de terceros. Ahora sale el aviso de por qué no se puede crear la simetría, y la explicación de cada operación se lee entera.",
-                     "fecha":  "2026-11-04"
-                 },
                  {
                      "id":  "tools",
                      "nombre":  "DPG Tools",
@@ -98,6 +85,19 @@
                      "sha256":  "7519DB1DA87DDC2C1D4AE2DC25EA83560C247FE710F8F6146B35ED09BCD51F17",
                      "novedades":  "El panel Operaciones de ESPRIT en su propia ventana, para la segunda pantalla: operaciones, características, herramientas y propiedades, la trayectoria en 3D con la pieza de fondo, copiar y pegar operaciones, filtros por columna y los mensajes de error de ESPRIT.",
                      "fecha":  "2026-11-25"
+                 },
+                 {
+                     "id":  "espejo",
+                     "nombre":  "DPG Espejo",
+                     "descripcion":  "Refleja la pieza completa o las operaciones marcadas, con su concordancia.",
+                     "carpeta":  "DPG.Espejo",
+                     "archivo":  "DPG.Espejo.dll",
+                     "color":  "#3F8CFF",
+                     "version":  "1.4.7",
+                     "paquete":  "paquetes/DPG.Espejo-1.4.7.zip",
+                     "sha256":  "2A99650DFB99247511ECED2F3025936EAE4BB956E230D8258D06DA0BECB8FCA7",
+                     "novedades":  "Swarf por curvas: la extensión de entrada y la de salida quedan en el extremo reflejado del original. FreeForm entre curvas: ya no da «Correspondencia errónea entre los puntos iniciales». Multi5x con superficie directriz: la superficie se refleja y el lado de la proyección se invierte solo. Barrido paramétrico: el paso arranca por el mismo lado que en el original. Swarf por característica reglada y por pieza FreeForm: los puntos inicial y final ya no se cambian de sitio por error.",
+                     "fecha":  "2026-12-22"
                  }
              ],
     "origenes":  [
