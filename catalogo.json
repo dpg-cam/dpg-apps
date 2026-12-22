@@ -93,10 +93,10 @@
                      "carpeta":  "DPG.Espejo",
                      "archivo":  "DPG.Espejo.dll",
                      "color":  "#3F8CFF",
-                     "version":  "1.4.7",
-                     "paquete":  "paquetes/DPG.Espejo-1.4.7.zip",
-                     "sha256":  "2A99650DFB99247511ECED2F3025936EAE4BB956E230D8258D06DA0BECB8FCA7",
-                     "novedades":  "Swarf por curvas: la extensión de entrada y la de salida quedan en el extremo reflejado del original. FreeForm entre curvas: ya no da «Correspondencia errónea entre los puntos iniciales». Multi5x con superficie directriz: la superficie se refleja y el lado de la proyección se invierte solo. Barrido paramétrico: el paso arranca por el mismo lado que en el original. Swarf por característica reglada y por pieza FreeForm: los puntos inicial y final ya no se cambian de sitio por error.",
+                     "version":  "1.4.8",
+                     "paquete":  "paquetes/DPG.Espejo-1.4.8.zip",
+                     "sha256":  "C64B4AA067095E24E7EFB1EEB46AA2CE0A88554C9E87C315C86B23A6BAA131AF",
+                     "novedades":  "IMPORTANTE: las Multi5x que cortan en un solo sentido ya conservan la concordancia. Con la 1.4.7 quedaban cortando en oposición: si reflejaste una pieza con ella, revisa el sentido de corte o vuelve a reflejarla. Además, desde la 1.4.0: superficies directrices sueltas reflejadas, FreeForm entre curvas sin error de puntos iniciales, extensiones de entrada y salida del swarf por curvas en su extremo y paso del barrido paramétrico por el mismo lado que el original.",
                      "fecha":  "2026-12-22"
                  }
              ],
