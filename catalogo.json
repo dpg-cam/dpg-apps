@@ -1,11 +1,11 @@
 {
-    "publicado":  "2026-12-22",
+    "publicado":  "2026-12-27",
     "lanzador":  {
-                     "version":  "1.2.1",
-                     "paquete":  "paquetes/DPG.Lanzador-1.2.1.zip",
-                     "sha256":  "74868A0B6CF32B181F19805A0014B71E8F56CC2ECC44BC2D736DE715A5DB1938",
-                     "novedades":  "La ventana de licencia pide la licencia por correo con un botón: abre el correo ya escrito a ventas@dpg-cam.com con el código del equipo.",
-                     "fecha":  "2026-11-04"
+                     "version":  "1.3.0",
+                     "paquete":  "paquetes/DPG.Lanzador-1.3.0.zip",
+                     "sha256":  "C9F10A23B4F1E979B375F4B5A2016F068EA31D78A151CCB11F06C6423D282F53",
+                     "novedades":  "Nuevo aspecto, con las apps en tarjetas",
+                     "fecha":  "2026-12-27"
                  },
     "apps":  [
                  {
